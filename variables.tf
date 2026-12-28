@@ -9,9 +9,9 @@ variable "environment" {
   
 }
 
-# variable "component" {
-#     type = string
-# }
+variable "component" {
+    type = string
+}
 
 variable "sg_name" {
    type = string  
