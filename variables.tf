@@ -11,6 +11,7 @@ variable "environment" {
 
 variable "component" {
     type = string
+    default = " "
 }
 
 variable "sg_name" {
